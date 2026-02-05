@@ -1,0 +1,3 @@
+in completely backend app database connection is easy and connect only once in next we first check database is already cnnected or not
+IMP in next.js not everything is running continuosly like backend but run when demand is there
+in nextjs env variables already distribute to all files
